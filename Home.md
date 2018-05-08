@@ -4,6 +4,18 @@ Here is the wiki on the firmware for the windlogger
 
 ## Software structure
 
-The software is developed to work on the Atmega 1284p, so a variant of the bootloader i available in the [HERE](URL)
+### core improvement
+
+A small trick was improved on the arduino core in order to permit to switch the millis and micro functions on the timer 2. see [HERE](https://github.com/netbomo/arduino_core_improvement)
+
+### Upload the bootloader
+
+In order to use the arduino's coding style, it needs to upload a bootloader in the atmega1284p.
+
+The actual bootloader is located [HERE](https://github.com/netbomo/mighty-1284p).
+
+### Upload the firmware
+
+To upload the firmware we use actually the Sloeber IDE.
 
 Set Sloeber IDE to work on the firmware : [Here](IDE_config.md)
